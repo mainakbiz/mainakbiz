@@ -11,7 +11,7 @@ from make_ascii import RAMP
 
 ROOT = Path(__file__).resolve().parent.parent
 USER = "mainakbiz"
-JOINED = date(2026, 12, 23)
+JOINED = date(2025, 12, 23)
 
 WIDTH = 62
 
