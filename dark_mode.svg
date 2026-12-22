@@ -1,69 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="950" height="415" viewBox="0 0 950 415" font-family="Consolas, 'Courier New', monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="415" viewBox="0 0 940 415" font-family="Consolas, 'Courier New', monospace">
 <style>text { white-space: pre; }</style>
-<rect width="950" height="415" rx="15" fill="#1e1e2e"/>
+<rect width="940" height="415" rx="15" fill="#1e1e2e"/>
 <g fill="#cdd6f4" font-size="9">
-<text x="28" y="39.0" textLength="345.6" lengthAdjust="spacing">⢪⢊⢎⢜⢌⢎⢪⢸⢨⠪⡪⡸⡨⡪⡸⡨⡪⢪⢸⢨⠪⡪⡸⡨⡪⢪⢸⢨⠪⡊⡎⡜⡌⡎⡪⡸⡨⡪⢪⢸⢨⠪⡪⡸⡨⡪⢪⢸⢨⠪⡊⡎⡜⡌⡎⡪⡸⡨⡪⢪⢸⢨⠪⡪</text>
-<text x="28" y="49.4" textLength="345.6" lengthAdjust="spacing">⡱⡡⡣⡪⢢⠣⡣⡱⡡⡣⢣⠪⡪⡸⡨⡢⡣⢣⢱⢡⠣⡣⡪⡸⡨⡪⢢⠣⡃⡇⡕⡜⡌⡎⡪⡸⡨⡪⡊⡆⢇⢣⠣⡪⢪⢸⢨⢢⠣⡣⢣⢱⢸⢨⠪⡪⡸⡨⡪⡊⡆⢇⢣⢱</text>
-<text x="28" y="59.8" textLength="345.6" lengthAdjust="spacing">⢜⠔⡕⢜⠜⡜⡌⡆⢇⢎⢎⢪⢢⠣⡪⡢⢣⢣⢱⢸⠸⡰⡱⡘⡌⡎⡪⡪⡊⡎⡜⡌⡎⠌⢐⢜⢔⠕⡜⢜⠜⡜⢜⠜⡜⢔⠕⡅⡇⡣⡣⢣⢱⢡⢣⢱⢸⠰⡱⡸⡘⡜⢜⢔</text>
-<text x="28" y="70.2" textLength="345.6" lengthAdjust="spacing">⢪⢊⢎⢎⢪⢢⠣⡪⡪⡢⢣⢱⢡⢣⢱⢸⢘⢔⠕⡅⡇⡕⡜⢜⢌⢎⢜⢔⢕⢱⠸⠈⠀⠀⡎⡆⢇⢣⢃⢇⢣⢃⢇⢣⢱⠱⡑⡅⡇⡕⡜⡜⢔⠕⡅⡇⡕⢕⢱⢸⢨⠪⡊⡆</text>
-<text x="28" y="80.6" textLength="345.6" lengthAdjust="spacing">⡱⡑⡕⢜⢌⢆⢇⠇⡎⡪⡊⡎⡢⡣⡱⡡⡣⡱⡑⡕⢜⢌⢎⢪⠢⡣⡱⡸⡨⠊⠀⠀⠀⣜⢌⢎⢪⢊⢎⢜⠜⡌⠎⡸⡘⡜⢜⠜⡌⡎⡜⡸⡘⡜⡌⡆⢇⢣⢣⢱⠸⡸⡘⡜</text>
-<text x="28" y="91.0" textLength="345.6" lengthAdjust="spacing">⢜⢌⢎⢪⢸⢰⢑⢕⢱⢡⢣⢱⠱⡸⡰⡱⢸⠰⡑⡕⢕⢅⢇⢕⠕⡕⠜⠔⠁⠀⠀⠀⠨⠇⠣⣧⣣⣱⢱⠸⠘⠀⢐⢎⢪⠪⡊⡎⡪⡸⡨⡪⢪⢸⠰⡱⢱⢑⢕⠜⡜⡌⡎⡜</text>
-<text x="28" y="101.4" textLength="345.6" lengthAdjust="spacing">⢪⠢⡃⡇⡕⡅⡇⡕⡅⡇⢎⢆⢇⢇⢎⢪⢊⢎⢎⢪⠪⡢⢣⠪⡊⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣿⣶⣄⠠⡕⡕⢕⢱⢑⢕⢱⠱⡘⡜⡸⡰⡱⢱⢑⢅⢇⢕⠕⡜⡌⢎</text>
-<text x="28" y="111.8" textLength="345.6" lengthAdjust="spacing">⡱⡑⡕⢕⠜⡔⢕⢜⢌⢎⢪⢢⠣⡪⡸⡰⡑⡕⢜⢌⢎⢎⠪⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢻⣿⣧⡇⡇⡣⡣⡱⡑⡕⢕⢱⠱⡘⡜⡌⡎⡪⡢⡃⡇⡕⡜⢜</text>
-<text x="28" y="122.2" textLength="345.6" lengthAdjust="spacing">⢜⢌⢎⢪⠪⡪⢪⠢⡣⡪⡊⡆⡇⢇⢕⢜⢌⢎⢪⢢⠣⡪⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠿⢿⣾⡌⡆⢇⢕⢜⠜⡜⢜⠜⡌⡆⡇⡕⡜⡌⡎⡜⢜⢌</text>
-<text x="28" y="132.6" textLength="345.6" lengthAdjust="spacing">⢪⠢⡣⡱⡑⡕⡱⡑⡕⢜⢌⢎⢜⠜⡌⡆⡇⡕⡅⡇⡣⡁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢻⣷⣕⢕⢱⢡⠣⡣⢣⠣⡣⡱⡸⡨⡢⡣⡪⡊⡎⡪</text>
-<text x="28" y="143.0" textLength="345.6" lengthAdjust="spacing">⡱⡑⡕⡜⢜⢌⢎⢪⢸⠸⡰⡱⢸⢘⢌⢆⢇⢎⢪⢸⠨⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⣿⣷⡱⡡⡣⡱⡱⡑⡕⡱⡸⡰⡱⡸⢰⠱⡸⡨⡪</text>
-<text x="28" y="153.4" textLength="345.6" lengthAdjust="spacing">⢜⢌⢎⢜⢌⢆⢇⢕⢕⢱⠱⡸⡘⡜⡸⡨⡢⢣⢣⢱⠑⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⣿⣿⢎⢪⠢⡣⢪⢪⢸⢨⢢⠣⡪⡸⡘⡜⡌⡆⡇</text>
-<text x="28" y="163.8" textLength="345.6" lengthAdjust="spacing">⢪⠢⡣⡱⡡⡣⢪⠢⡣⡱⡑⡅⡇⡕⢕⢜⢸⢨⢢⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣽⣿⢕⢱⢑⢕⢱⢑⢜⢌⢆⢇⢇⢕⢕⢱⠸⡨⡪</text>
-<text x="28" y="174.2" textLength="345.6" lengthAdjust="spacing">⡱⡑⡕⢜⠔⡕⡱⡑⡕⢜⠜⡌⡎⡜⢜⢌⢎⢪⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⣿⡏⡎⡪⡸⡨⡪⡊⡆⢇⢕⢜⠔⡕⢜⢔⢕⢕⢜</text>
-<text x="28" y="184.6" textLength="345.6" lengthAdjust="spacing">⢜⢌⢎⢪⠪⡊⡎⡪⡊⡎⡪⢪⠂⠣⠣⡣⡱⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣧⠀⣺⣿⡸⡨⡪⢪⠸⡰⡑⡕⢕⢱⠸⡘⡜⡌⡆⡇⢎⢆</text>
-<text x="28" y="195.0" textLength="345.6" lengthAdjust="spacing">⢪⠢⡣⡃⡇⡣⡱⡡⡣⡱⡱⠁⠀⠀⠀⠈⠘⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡉⢀⠸⡟⡌⡎⡜⢜⠜⡌⡎⡜⢜⢸⢘⢜⢌⢎⢜⢌⢎⢆</text>
-<text x="28" y="205.4" textLength="345.6" lengthAdjust="spacing">⡱⡑⡕⢜⠜⡌⡎⡜⡔⢕⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡗⡕⢕⢱⠸⡰⢱⢑⢕⠕⡜⢜⢜⢸⢘⢔⢕⠜⡔⢕⢜⢔</text>
-<text x="28" y="215.8" textLength="345.6" lengthAdjust="spacing">⢜⢌⢎⢪⠪⡪⡸⡰⡑⡕⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣲⢕⢕⠕⡕⡱⡑⡕⢕⢅⢇⢣⢣⠱⡡⡣⡱⡸⡘⡜⢜⠔⡕</text>
-<text x="28" y="226.2" textLength="345.6" lengthAdjust="spacing">⢪⠢⡣⡱⡑⡕⢜⠔⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣀⢀⢜⢪⢢⠣⡣⡱⡑⡕⡱⡑⡜⡌⡆⡇⡇⡕⡜⡌⡎⡪⡊⡎⡪</text>
-<text x="28" y="236.6" textLength="345.6" lengthAdjust="spacing">⡱⡑⡕⡜⡌⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⡟⢇⢣⠣⡣⡱⡱⢱⠸⡨⡪⢪⢸⢨⢪⢸⠰⡱⡸⡨⡢⡣⢣⠱⡑⡕</text>
-<text x="28" y="247.0" textLength="345.6" lengthAdjust="spacing">⢜⢌⠎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣤⡔⡏⡎⡎⢎⢪⢪⢸⢨⠪⡪⢪⢸⢘⢔⢕⢱⠸⡘⡌⡆⢇⢎⢪⢊⢎⢎⢪</text>
-<text x="28" y="257.4" textLength="345.6" lengthAdjust="spacing">⠪⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠀⠀⠀⣲⢎⡢⡀⡀⠀⢠⢟⢕⠕⡜⢜⠜⡜⢔⠕⡅⡇⡣⡣⡱⡑⡕⢜⢔⢕⢕⢱⢑⢕⢅⢇⢕⠕⡜⢔</text>
-<text x="28" y="267.8" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⢱⣷⢌⢯⣾⣿⣜⢌⢎⠎⡆⡣⡃⡇⡣⡣⡃⡇⡣⡣⡱⢱⠸⡰⡱⡸⡸⢰⠱⡸⡨⡪⢢⠣⡪⡢⢣⠣⡣</text>
-<text x="28" y="278.2" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢘⢯⣷⡵⢻⣾⣿⡜⡔⡕⢕⢱⢑⢕⢱⢸⢨⠪⡊⡆⢇⢣⠣⡣⢪⠢⡣⡃⡇⡣⡪⡊⡎⡪⡪⡸⡘⡜⡌</text>
-<text x="28" y="288.6" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠎⡽⡜⣿⣿⡿⢎⢎⢪⢪⢸⢨⠪⡢⡣⡃⡇⡣⡣⡃⡇⡣⡣⢣⢱⢡⢣⢱⢸⢨⠪⡊⡆⡣⡱⡸⡨</text>
-<text x="28" y="299.0" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠄⢚⡈⢧⣄⢣⠪⡊⡆⡣⡱⡑⡕⡜⡌⡎⡪⡢⢣⢱⠱⡸⢸⠰⡑⡅⡇⡕⡅⢇⢣⢃⢇⢕⠕⡜</text>
-<text x="28" y="309.4" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⢂⡘⣿⣮⢎⢎⢪⢪⢸⢨⠪⡢⡣⡱⢱⠸⡸⡰⡱⢱⢑⢕⠕⡕⢜⠔⡕⢕⢕⢱⢡⢣⢱⢑</text>
-<text x="28" y="319.8" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢂⠈⢿⣷⣕⢕⠜⡔⢕⢱⠱⡘⡜⡸⡘⡌⡆⡇⡣⡣⡱⡑⡕⡱⡑⡕⢕⢅⢇⢕⢜⢔⢕</text>
-<text x="28" y="330.2" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢂⠘⡽⣻⣆⢇⢇⢇⢣⠣⡃⡇⡕⢕⢱⠱⡸⡨⡢⡣⡱⡡⡣⡱⡑⡕⢜⢔⠕⡜⢔⢕</text>
-<text x="28" y="340.6" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⣄⠘⣿⣿⣧⡣⡪⡢⡣⢣⠣⡪⡪⡊⡎⡪⡢⢣⠪⡢⡣⡪⢪⠸⡘⡜⢔⠕⡕⢕⢜</text>
-<text x="28" y="351.0" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢡⠄⠘⣿⣿⣷⢸⠰⡑⡕⢕⠕⡜⡌⡎⡜⡌⡎⢎⢪⠢⡃⡇⡣⡣⢣⢃⢇⢣⢣⠱</text>
-<text x="28" y="361.4" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢣⠀⢹⣿⣿⡧⡣⢣⢃⢇⢣⠣⡪⡊⡆⢇⢎⢎⢪⢊⢎⢪⠪⡸⡘⡌⡎⡪⡢⢍</text>
-<text x="28" y="371.8" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠆⠈⡼⡇⡸⡸⡘⡌⡎⡪⡊⡎⡜⡸⡨⡢⡣⡱⡑⡅⡇⡣⡣⡱⡑⡅⡇⡎⢎</text>
-<text x="28" y="382.2" textLength="345.6" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠀⢁⢿⡱⡡⡣⢣⢱⢡⢣⢱⢸⢘⢌⢎⢢⢣⢱⠱⡸⡨⡢⡣⡱⢱⢘⢜⢌</text>
+<text x="28" y="44.2" textLength="334.8" lengthAdjust="spacing">⢜⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌⢪⢘⢌</text>
+<text x="28" y="54.6" textLength="334.8" lengthAdjust="spacing">⢸⢐⠕⡅⡣⡱⡡⢣⢑⢅⢇⠕⡅⢇⠕⡅⡣⡱⡡⢣⠱⡡⢣⢑⢅⢇⠕⡅⢇⢕⠅⡇⢕⠅⢇⠕⡅⡣⡱⡡⢣⠱⡡⢣⠱⡡⢣⢑⢅⢇⢕⢱⠡⡣⡱⢡⠣⡱⡡⢣⢑⢕</text>
+<text x="28" y="65.0" textLength="334.8" lengthAdjust="spacing">⢪⠸⡨⡪⡘⡔⢜⢌⢎⢢⢱⠡⡣⡱⡑⡅⢇⢪⠸⡨⡊⢎⢪⠸⡐⡅⢇⢕⢱⢘⢌⠎⠂⡘⡜⡸⡨⡊⡆⢎⢪⢊⢎⠪⡪⢸⢨⢊⢆⢣⢊⢆⢣⢱⢘⢌⢎⢢⠣⡱⡑⡌</text>
+<text x="28" y="75.4" textLength="334.8" lengthAdjust="spacing">⢜⢸⠨⡢⠣⡪⡊⡆⢕⢱⢘⢌⢆⢣⠪⡸⡘⡌⢎⢪⠸⡘⡔⢕⠱⡑⡅⡣⡱⠡⠁⠀⢐⠜⡌⢆⢣⠪⡸⡘⡌⢆⢣⢱⠸⡨⡢⢣⢑⢅⢇⢪⢊⢆⢣⠱⡘⡔⢕⢱⢘⢌</text>
+<text x="28" y="85.8" textLength="334.8" lengthAdjust="spacing">⢜⠔⡕⡱⡑⢕⢌⢎⠪⡢⢣⠱⡘⡔⢕⢱⢘⢌⠎⡆⢇⢣⠪⡊⡎⡪⡸⡨⠊⠀⠀⠀⣎⢎⠜⡜⢔⢕⢱⢘⠜⠨⡸⢰⢑⢕⠜⡌⢎⢢⢱⢘⢔⢅⢣⠱⡑⡅⢇⠕⡅⡕</text>
+<text x="28" y="96.2" textLength="334.8" lengthAdjust="spacing">⡸⡨⢢⠣⡊⡎⡢⡱⡑⡅⢇⢕⠕⡅⢇⢕⠜⡔⢕⢜⢸⠰⡑⡕⢜⠌⠂⠀⠀⠀⠀⠈⠇⠑⠷⣼⣰⡑⠜⠀⠀⣸⢨⢪⠸⡐⡕⡱⡑⡅⢇⢕⠜⡔⡱⡑⡅⢇⢣⠱⡑⡜</text>
+<text x="28" y="106.6" textLength="334.8" lengthAdjust="spacing">⢢⠣⡱⡡⢣⢊⢎⢢⢱⠸⡨⡢⢣⠪⡊⡆⡣⡪⡊⢆⢕⢱⢑⠜⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⢿⣷⣤⢰⡱⡑⡜⢌⢎⢜⢰⢑⢜⢌⠆⡇⢎⢆⢣⠪⡊⡆⢇⢣⠪</text>
+<text x="28" y="117.0" textLength="334.8" lengthAdjust="spacing">⢸⢨⠢⡣⡑⡕⢌⢆⢣⠱⡑⡜⢔⢕⠱⡘⡌⢆⢕⠕⡅⡕⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣿⣮⣎⠜⡌⡆⡕⢜⢌⢆⢕⢱⠸⡰⡑⡜⢌⢎⠜⡌⡆⢇</text>
+<text x="28" y="127.4" textLength="334.8" lengthAdjust="spacing">⢱⢘⢌⢆⠇⡎⡪⡸⢰⢑⢕⠜⡌⡆⢇⢣⠱⡑⡅⡕⡜⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠛⢻⣧⡣⢪⠸⡰⡑⡌⢎⢢⠣⡱⡘⡌⢎⢢⠣⡱⡸⡨</text>
+<text x="28" y="137.8" textLength="334.8" lengthAdjust="spacing">⢪⠸⡐⡅⢇⢕⠜⡌⢎⢢⠣⡑⡕⡸⡨⡊⢎⢪⠸⡰⡁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣷⡕⡱⡘⡌⢎⢪⠪⡸⡨⢪⢘⢌⢆⢇⢕⢌⢎</text>
+<text x="28" y="148.2" textLength="334.8" lengthAdjust="spacing">⠪⡊⡎⢜⢌⢆⢣⠱⡑⡅⢇⢕⠜⡔⡱⢸⢘⢌⢎⢒⠄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢽⣿⡧⡣⡱⢸⢘⢔⢕⠱⡘⡌⢎⢢⠣⡢⡃⡎⡢</text>
+<text x="28" y="158.6" textLength="334.8" lengthAdjust="spacing">⢱⢑⢜⢌⢆⢣⠱⡑⡕⢜⢌⠆⡇⡕⢜⢌⢎⠢⡣⠡⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢘⣿⡿⡐⡕⢅⢣⢊⢆⢣⠣⡱⡑⡅⢇⢪⠢⡣⠪</text>
+<text x="28" y="169.0" textLength="334.8" lengthAdjust="spacing">⠜⡌⢆⢕⠜⡔⢕⢱⢘⢌⢆⢣⢱⠸⡨⡢⢣⠱⡑⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣏⢪⢘⢌⢎⢢⠣⡑⡕⢜⢌⠪⡊⡆⢇⠎⡕</text>
+<text x="28" y="179.4" textLength="334.8" lengthAdjust="spacing">⢱⢑⢅⠇⡕⢜⢌⢆⢣⢱⢘⢌⢆⢇⢕⠜⡌⡊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀⠀⣿⡟⡆⡣⡱⡑⡌⡆⢇⢣⠪⡢⢣⠱⡑⡜⡌⢎⢜</text>
+<text x="28" y="189.8" textLength="334.8" lengthAdjust="spacing">⢪⠸⡰⡑⢕⢱⢘⢔⢱⢡⠱⠁⠀⠈⠰⠕⡅⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡧⠐⣿⣗⢱⢘⢔⢱⢘⢌⢎⢢⠣⡪⢢⢃⢇⢪⠸⡨⡢</text>
+<text x="28" y="200.2" textLength="334.8" lengthAdjust="spacing">⡊⢎⢢⢃⢇⢕⠱⡘⡔⢅⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡠⡠⡹⡐⢥⠱⡘⡔⡱⡑⡌⡆⢇⢕⢅⢇⢪⢊⢪⢘⢌</text>
+<text x="28" y="210.6" textLength="334.8" lengthAdjust="spacing">⠪⡊⡆⡣⡊⡆⢇⢣⠪⡪⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡼⡱⡑⡜⢌⢆⢇⢣⢱⢘⢌⢆⢣⢱⢘⢔⢱⢘⢌⢎⠜⡔</text>
+<text x="28" y="221.0" textLength="334.8" lengthAdjust="spacing">⢱⠱⡘⡌⡪⡘⡌⡆⠇⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡗⡕⢜⠌⡎⡢⡱⡑⢜⢌⢆⢣⢱⢘⢌⢆⢣⠱⡘⡔⢕⡑</text>
+<text x="28" y="231.4" textLength="334.8" lengthAdjust="spacing">⢜⢸⠨⡪⢸⠨⠊⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⣾⠕⡜⡸⡨⡢⢣⠱⡑⡌⢎⠪⡢⡑⡕⡸⡨⢢⠣⡑⡕⡱⡸⢰⢑</text>
+<text x="28" y="241.8" textLength="334.8" lengthAdjust="spacing">⡸⢰⢑⠕⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⢐⢿⠰⡑⡕⢜⢔⢱⠡⡣⡱⡑⢕⠱⡑⡜⢌⢆⢣⠱⡑⢕⠜⢔⡑⡅⡣</text>
+<text x="28" y="252.2" textLength="334.8" lengthAdjust="spacing">⡸⠈⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣐⢀⠀⠀⠀⢈⣿⠫⡢⢣⠣⡱⡑⡜⢔⢕⢱⢨⢊⢎⠪⡪⢸⠰⡡⢣⠱⡑⡅⢇⢣⠪⡸⡨</text>
+<text x="28" y="262.6" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠢⢄⣦⡀⡟⣜⣮⣒⠔⡔⢌⢎⠪⡊⡆⢇⢕⠜⡌⢆⢣⢊⢆⢣⢊⢎⠜⡔⢕⢱⠡⡣⡱⡑⢕⠅⡇⢕⢌</text>
+<text x="28" y="273.0" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣵⣚⢽⣽⣷⡱⡑⢕⢜⢸⠨⡊⡎⡢⢣⠱⡑⡅⢇⢪⠢⡣⡊⡎⢜⢌⠆⡇⡕⡌⢎⠆⡇⡕⢕⢑</text>
+<text x="28" y="283.4" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠃⡏⡻⣐⣿⣿⣷⡜⡌⡆⡣⡱⢱⢘⠜⡌⢎⢪⠸⡘⡔⢕⠜⡔⡱⡑⡜⢌⢆⢣⠪⡪⢸⢐⠕⡅⢇</text>
+<text x="28" y="293.8" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡂⠱⡸⡯⡑⢌⢎⢌⠎⡜⢔⢕⠱⡑⢕⢅⢇⢣⠱⡡⡣⢪⠢⡃⡎⡪⡸⡐⡕⢜⢌⢆⢇⠕⡕</text>
+<text x="28" y="304.2" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠥⠘⣿⣔⢕⢸⠨⡊⡆⡣⡱⡑⡕⡌⢆⢣⠱⡑⡜⢔⢕⢱⢘⢌⢆⢣⠪⡊⡆⡕⢜⢌⢪</text>
+<text x="28" y="314.6" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠄⠙⣿⣧⡣⡱⡑⡅⢇⢪⠸⡐⡕⡱⡡⢣⠣⡪⡊⢆⢕⢱⢨⠢⡣⡑⡕⡌⢎⢢⠣⡑</text>
+<text x="28" y="325.0" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡄⠘⣮⢷⣕⠜⡌⢎⢜⢸⠨⡊⡆⡕⢅⢇⢪⠸⡨⡢⢣⢊⢎⢢⠣⡪⡘⡌⡆⢇⢣</text>
+<text x="28" y="335.4" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⡄⠙⣿⣿⣎⢪⢊⢆⢣⢱⠱⡘⡌⢎⢢⠣⡱⡑⡜⢌⢆⢣⢊⢎⠢⡣⡱⢸⢨⠢</text>
+<text x="28" y="345.8" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢣⠀⠸⣿⣿⡎⡆⡣⡱⡘⡌⡎⢜⢌⢆⢇⢕⠜⡌⢎⢢⠣⡱⡘⡜⢔⠱⡑⡜⢌</text>
+<text x="28" y="356.2" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⢣⠀⢿⣿⣿⣎⢢⠣⡊⡎⢜⢌⢆⢣⠢⡣⢱⠸⡨⡢⢣⢱⢘⢌⢎⠪⡪⡘⡌</text>
+<text x="28" y="366.6" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠆⢈⢺⡠⡑⡅⢇⢕⠜⡌⡆⢕⠅⡇⢎⢪⠪⡘⡌⢎⢢⠣⡱⡘⡌⡆⡣⡱</text>
+<text x="28" y="377.0" textLength="334.8" lengthAdjust="spacing">⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠈⡈⢧⡣⡃⡇⢕⠅⡇⡪⡊⡎⢜⢌⠆⡇⡣⡱⡑⡅⢇⠕⡜⢌⠪⡌⢆</text>
 </g>
 <g font-size="14">
-<text x="401.6" y="42.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#cdd6f4">mainak@mainakbiz </tspan><tspan fill="#6c7086">—————————————————————————————————————————————</tspan></text>
-<text x="401.6" y="61.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">OS</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ...........................</tspan><tspan fill="#89b4fa"> Windows 11, Arch Linux (WSL)</tspan></text>
-<text x="401.6" y="79.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Uptime</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ........................</tspan><tspan fill="#89b4fa"> 0 years, 11 months, 29 days</tspan></text>
-<text x="401.6" y="98.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Location</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ............................................</tspan><tspan fill="#89b4fa"> India</tspan></text>
-<text x="401.6" y="116.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Stack</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ............................</tspan><tspan fill="#89b4fa"> React, Next.js, Supabase</tspan></text>
-<text x="401.6" y="135.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Tools</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .....................................</tspan><tspan fill="#89b4fa"> VS Code, Cursor</tspan></text>
-<text x="401.6" y="153.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Languages</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .............</tspan><tspan fill="#89b4fa"> TypeScript, JavaScript, Python, SQL</tspan></text>
-<text x="401.6" y="172.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Role</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..................................</tspan><tspan fill="#89b4fa"> Full-Stack Engineer</tspan></text>
-<text x="401.6" y="190.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">AI.Models</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .........................</tspan><tspan fill="#89b4fa"> Opus, Astra, Muse Spark</tspan></text>
-<text x="401.6" y="209.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">AI.Agents</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ....................</tspan><tspan fill="#89b4fa"> Claude Code, Codex, OpenCode</tspan></text>
-<text x="401.6" y="227.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">GitHub</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..........................................</tspan><tspan fill="#89b4fa"> mainakbiz</tspan></text>
-<text x="401.6" y="246.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#cdd6f4">- Contact </tspan><tspan fill="#6c7086">————————————————————————————————————————————————————</tspan></text>
-<text x="401.6" y="264.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Email</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .................................</tspan><tspan fill="#89b4fa"> hello@mainakbiz.com</tspan></text>
-<text x="401.6" y="283.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">LinkedIn</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ....................................</tspan><tspan fill="#89b4fa"> in/mainakbiz/</tspan></text>
-<text x="401.6" y="301.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Twitter</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ........................................</tspan><tspan fill="#89b4fa"> @mainakbiz</tspan></text>
-<text x="401.6" y="320.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#cdd6f4">- GitHub Stats </tspan><tspan fill="#6c7086">———————————————————————————————————————————————</tspan></text>
-<text x="401.6" y="338.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Repos</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ........</tspan><tspan fill="#89b4fa"> 2 {Contributed: 0}</tspan><tspan fill="#cdd6f4"> | </tspan><tspan fill="#cba6f7">Stars</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..............</tspan><tspan fill="#89b4fa"> 0</tspan></text>
-<text x="401.6" y="357.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Commits</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .....................</tspan><tspan fill="#89b4fa"> 593</tspan><tspan fill="#cdd6f4"> | </tspan><tspan fill="#cba6f7">Followers</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..........</tspan><tspan fill="#89b4fa"> 2</tspan></text>
+<text x="390.8" y="42.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#cdd6f4">mainak@mainakbiz </tspan><tspan fill="#6c7086">—————————————————————————————————————————————</tspan></text>
+<text x="390.8" y="61.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">OS</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ...........................</tspan><tspan fill="#89b4fa"> Windows 11, Arch Linux (WSL)</tspan></text>
+<text x="390.8" y="79.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Uptime</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ........................</tspan><tspan fill="#89b4fa"> 0 years, 11 months, 29 days</tspan></text>
+<text x="390.8" y="98.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Location</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ............................................</tspan><tspan fill="#89b4fa"> India</tspan></text>
+<text x="390.8" y="116.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Stack</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ............................</tspan><tspan fill="#89b4fa"> React, Next.js, Supabase</tspan></text>
+<text x="390.8" y="135.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Tools</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .....................................</tspan><tspan fill="#89b4fa"> VS Code, Cursor</tspan></text>
+<text x="390.8" y="153.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Languages</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .............</tspan><tspan fill="#89b4fa"> TypeScript, JavaScript, Python, SQL</tspan></text>
+<text x="390.8" y="172.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Role</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..................................</tspan><tspan fill="#89b4fa"> Full-Stack Engineer</tspan></text>
+<text x="390.8" y="190.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">AI.Models</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .........................</tspan><tspan fill="#89b4fa"> Opus, Astra, Muse Spark</tspan></text>
+<text x="390.8" y="209.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">AI.Agents</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ....................</tspan><tspan fill="#89b4fa"> Claude Code, Codex, OpenCode</tspan></text>
+<text x="390.8" y="227.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">GitHub</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..........................................</tspan><tspan fill="#89b4fa"> mainakbiz</tspan></text>
+<text x="390.8" y="246.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#cdd6f4">- Contact </tspan><tspan fill="#6c7086">————————————————————————————————————————————————————</tspan></text>
+<text x="390.8" y="264.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Email</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .................................</tspan><tspan fill="#89b4fa"> hello@mainakbiz.com</tspan></text>
+<text x="390.8" y="283.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">LinkedIn</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ....................................</tspan><tspan fill="#89b4fa"> in/mainakbiz/</tspan></text>
+<text x="390.8" y="301.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Twitter</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ........................................</tspan><tspan fill="#89b4fa"> @mainakbiz</tspan></text>
+<text x="390.8" y="320.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#cdd6f4">- GitHub Stats </tspan><tspan fill="#6c7086">———————————————————————————————————————————————</tspan></text>
+<text x="390.8" y="338.8" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Repos</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ........</tspan><tspan fill="#89b4fa"> 2 {Contributed: 0}</tspan><tspan fill="#cdd6f4"> | </tspan><tspan fill="#cba6f7">Stars</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..............</tspan><tspan fill="#89b4fa"> 0</tspan></text>
+<text x="390.8" y="357.3" textLength="520.8" lengthAdjust="spacing"><tspan fill="#6c7086">. </tspan><tspan fill="#cba6f7">Commits</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> .....................</tspan><tspan fill="#89b4fa"> 595</tspan><tspan fill="#cdd6f4"> | </tspan><tspan fill="#cba6f7">Followers</tspan><tspan fill="#cdd6f4">:</tspan><tspan fill="#6c7086"> ..........</tspan><tspan fill="#89b4fa"> 2</tspan></text>
 </g>
 <g>
-<rect x="418.4" y="373.8" width="24" height="14" fill="#45475a"/>
-<rect x="442.4" y="373.8" width="24" height="14" fill="#f38ba8"/>
-<rect x="466.4" y="373.8" width="24" height="14" fill="#a6e3a1"/>
-<rect x="490.4" y="373.8" width="24" height="14" fill="#f9e2af"/>
-<rect x="514.4" y="373.8" width="24" height="14" fill="#89b4fa"/>
-<rect x="538.4" y="373.8" width="24" height="14" fill="#cba6f7"/>
-<rect x="562.4" y="373.8" width="24" height="14" fill="#94e2d5"/>
-<rect x="586.4" y="373.8" width="24" height="14" fill="#bac2de"/>
+<rect x="407.6" y="373.8" width="24" height="14" fill="#45475a"/>
+<rect x="431.6" y="373.8" width="24" height="14" fill="#f38ba8"/>
+<rect x="455.6" y="373.8" width="24" height="14" fill="#a6e3a1"/>
+<rect x="479.6" y="373.8" width="24" height="14" fill="#f9e2af"/>
+<rect x="503.6" y="373.8" width="24" height="14" fill="#89b4fa"/>
+<rect x="527.6" y="373.8" width="24" height="14" fill="#cba6f7"/>
+<rect x="551.6" y="373.8" width="24" height="14" fill="#94e2d5"/>
+<rect x="575.6" y="373.8" width="24" height="14" fill="#bac2de"/>
 </g></svg>
