@@ -17,7 +17,7 @@ WIDTH = 62
 
 
 PROFILE = [
-    ("OS", "Windows 11, Arch Linux (WSL)"),
+    ("OS", "Windows 11, Arch Linux (Omarchy)"),
     ("Uptime", "{uptime}"),
     ("Location", "India"),
     ("Stack", "React, Next.js, Supabase"),
